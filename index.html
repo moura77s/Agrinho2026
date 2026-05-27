@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel AgroVerde - Simulador</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="modo-comum">
+    <header>
+        <h1>Painel AgroVerde</h1>
+        <p>Simule o impacto da sustentabilidade na produção</p>
+    </header>
+    <section class="seletor-container"> <span>Modo Comum</span> <label class="switch"> <input type="checkbox"
+                id="toggleModo" onchange="alternarPainel()"> <span class="slider"></span> </label> <span>Modo
+            Sustentável</span> </section>
+    <main class="dashboard">
+        <div class="indicador">
+            <h3>Uso de Água</h3>
+            <p id="valorAgua">1.000 Litros/ton</p>
+        </div>
+        <div class="indicador">
+            <h3>Saúde do Solo</h3>
+            <p id="valorSolo">Pobre</p>
+        </div>
+        <div cl
